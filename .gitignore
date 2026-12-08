@@ -1,0 +1,15 @@
+# API keys
+.env
+*.env
+
+# Run outputs and local case files
+results/
+data/cases/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# macOS
+.DS_Store
