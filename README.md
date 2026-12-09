@@ -15,7 +15,7 @@
 
 <p align="center">
   <a href="https://luhe-research.github.io/MariBench/"><img src="https://img.shields.io/badge/Project-Page-1565C0" alt="Project page"></a>
-  <img src="https://img.shields.io/badge/Paper-coming%20soon-lightgrey" alt="Paper: coming soon">
+  <a href="https://arxiv.org/abs/2612.12986"><img src="https://img.shields.io/badge/arXiv-2612.12986-b31b1b" alt="arXiv"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green" alt="License: MIT"></a>
   <img src="https://img.shields.io/badge/Python-3.9%2B-blue" alt="Python 3.9+">
 </p>
@@ -100,4 +100,16 @@ The code in this repository is released under the MIT License.
 
 ## Citation
 
-A BibTeX entry will be added when the paper is published.
+If you use MariBench, please cite:
+
+```bibtex
+@misc{lu2026maribench,
+  title         = {MariBench: Benchmarking LLM Agents for Maritime Operational Judgment over Raw AIS Data},
+  author        = {He Lu and Zhiren Gong and Fuyao Zhang and Tianbing Xia and Yufan Huang and Wei Yang Bryan Lim and Ran Yan},
+  year          = {2026},
+  eprint        = {2612.12986},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI},
+  url           = {https://arxiv.org/abs/2612.12986}
+}
+```
